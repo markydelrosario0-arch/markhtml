@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mark Del Rosario | MiD</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #1a0223;
+      color: white;
+      padding-top: 80px; /* space for fixed header */
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #453a4e;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .logo img {
+      width: 40px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ff59f7;
+    }
+
+    .menu-toggle {
+      display: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 2rem;
+        background: #2e044e;
+        padding: 1rem;
+        border-radius: 10px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+    /* Hero section styling */
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: url('background.png') no-repeat center/cover;
+      position: relative;
+    }
+
+    .hello-text {
+      color: #ff59f7;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero h1 span {
+      color: #f0c800;
+    }
+
+    .tools {
+      margin-bottom: 2rem;
+    }
+
+    .tool-icons img {
+      width: 40px;
+      margin: 0 0.5rem;
+    }
+
+    .profile-pic {
+      margin-top: 2rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .profile-pic img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 5px solid white;
+    }
+
+    .social-icons {
+      margin-top: 0.5rem;
+    }
+
+    .social-icons a {
+      color: white;
+      margin: 0 0.5rem;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ff59f7;
+    }
+
+    /* Section Styles */
+    .about {
+      background: #360348;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #e0d5f0;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="Profile.png" alt="Logo" />
+    </div>
+    <nav>
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="contact.html">Contact</a></li> <!-- Updated this line -->
+      </ul>
+    </nav>
+  </header>
+  
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hello-text">HELLO!</div>
+    <h1>I’m Mark Del Rosario</h1>
+    <div class="tools">
+      <p>The tools that I use:</p>
+      <div class="tool-icons">
+        <img src="ai.png" alt="AI"/>
+        <img src="ps.png" alt="Photoshop"/>
+        <img src="pr.png" alt="Premiere"/>
+        <img src="id.png" alt="InDesign"/>
+        <img src="an.png" alt="Animate"/>
+      </div>
+      
+
+</div>
+<div class="profile-pic">
+  <p>Photo of me:</p>
+  <img src="Logo.jpg" alt="Mark Del Rosario" />
+
+      
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About</h2>
+    <p>
+      Hello! I’m Mark Del Rosario. I enjoy creating digital art, especially the kind of artworks I often see online that inspire me. It’s something I’m passionate about, but I don’t do it all the time. I usually create digital art whenever I have extra time, using those moments to explore new ideas, styles, and techniques. For me, it’s not just a hobby
+    </p>
+  </section>
+  <div class="art-header" style="margin-left:520px;">
+    <h3>Some Examples of My Art:</h3>
+  </div>
+  
+  
+  <div class="about-gallery"> 
+    <img src="we1.png" width="400" style="margin-left: 20px;">
+    <img src="we2.png" width="400">
+    <img src="we3.png" width="400" height="512">
+  </div>
+
+  <!-- Main Content Section 1 -->
+<section class="content-section" id="project1">
+  <div class="content-header">
+    <h2>Digital Art Exploration</h2>
+    <p class="subtitle">January 2026</p>
+  </div>
+  <div class="content-images">
+    <img src="123.png" alt="Art Example 1" class="hover-img">
+    <img src="1234.png" alt="Art Example 2" class="hover-img">
+    <img src="12345.png" alt="Art Example 3" class="hover-img">
+  </div>
+  
+  <div class="content-text">
+    <p>
+      These art projects were part of my school activities, where I explored digital painting techniques and experimented with lighting, textures, and composition.
+    </p>
+    <p>
+      I focused on creating depth and highlighting key subjects while refining my artistic style.
+    </p>
+    <p>
+      These assignments helped me improve my workflow in Photoshop and AI-based tools and gain valuable experience in producing polished digital artworks.
+  </div>
+</section>
+
+
+
+  
+
+  <!-- JavaScript -->
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    mobileMenu.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    navItems.forEach(item => {
+      item.addEventListener('click', () => {
+        navLinks.classList.remove('active'); // close menu on link click
+      });
+    });
+  </script>
+</body>
+</html>
